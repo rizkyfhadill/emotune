@@ -100,7 +100,7 @@ const HeroSection = () => {
               variant="ghost"
               className="h-14 px-10 text-[13px] font-medium rounded-full text-zinc-400 hover:text-zinc-900 hover:bg-zinc-50 transition-all duration-500 flex gap-2 "
             >
-              browse stories <Search className="w-4 h-4" />
+              Browse stories <Search className="w-4 h-4" />
             </Button>
           </Link>
         </motion.div>

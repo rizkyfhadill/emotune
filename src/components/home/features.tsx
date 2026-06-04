@@ -4,17 +4,17 @@ import { Music, MessageSquareHeart, Eye } from "lucide-react";
 
 const features = [
   {
-    title: "send a message",
+    title: "Send a message",
     desc: "write an anonymous message and pick a meaningful song to go with it.",
     icon: <MessageSquareHeart className="w-6 h-6 stroke-[1.5]" />,
   },
   {
-    title: "explore messages",
+    title: "Explore messages",
     desc: "discover messages shared by others. who knows—one might be for you!",
     icon: <Music className="w-6 h-6 stroke-[1.5]" />,
   },
   {
-    title: "view full story",
+    title: "View full story",
     desc: "tap a message card to read it fully and hear the song behind the story.",
     icon: <Eye className="w-6 h-6 stroke-[1.5]" />,
   },
