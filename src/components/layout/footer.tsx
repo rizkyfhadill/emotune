@@ -36,8 +36,8 @@ const Footer = () => {
               <div className="w-8 h-0.5 bg-zinc-900 rounded-full" />
             </div>
             <p className="text-[15px] text-zinc-400 max-w-sm leading-relaxed font-normal ">
-              a minimalist space to convey unspoken emotions through melodies.
-              let the music speak where words fail.
+              A minimalist space to convey unspoken emotions through melodies.
+              Let the music speak where words fail.
             </p>
             <div className="flex gap-3 mt-2">
               {socialLinks.map((social, index) => (
@@ -64,10 +64,10 @@ const Footer = () => {
           {/* Quick Links */}
           <div className="flex flex-col gap-6 md:col-span-3">
             <h3 className="text-[11px] font-medium tracking-[0.2em] text-zinc-300 ">
-              navigation
+              Navigation
             </h3>
             <nav className="flex flex-col gap-4">
-              {["submit message", "browse feed", "developer portfolio"].map(
+              {["Submit message", "Browse feed", "Developer portfolio"].map(
                 (item) => (
                   <a
                     key={item}
@@ -83,11 +83,11 @@ const Footer = () => {
           {/* Inspiration Section */}
           <div className="flex flex-col gap-6 md:col-span-3">
             <h3 className="text-[11px] font-medium tracking-[0.2em] text-zinc-300 ">
-              acknowledgements
+              Acknowledgements
             </h3>
             <div className="flex flex-col gap-4">
               <p className="text-sm font-normal leading-relaxed  text-zinc-400">
-                inspired by the soul of{" "}
+                Inspired by the soul of{" "}
                 <a
                   href="https://sendthesong.xyz"
                   target="_blank"
