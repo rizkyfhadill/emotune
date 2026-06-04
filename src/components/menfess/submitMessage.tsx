@@ -410,10 +410,10 @@ const SubmitMessage = () => {
                 <AlertCircle className="w-5 h-5 text-zinc-400" />
               </div>
               <h2 className="mb-4 text-xl font-medium  text-zinc-900">
-                before you spill...
+                Before you spill...
               </h2>
               <p className="mb-8 text-sm font-normal leading-relaxed  text-zinc-400">
-                once your message is sent, it cannot be deleted. please check
+                Once your message is sent, it cannot be deleted. please check
                 twice. limit{" "}
                 <span className="font-medium text-zinc-900">
                   3 messages/day
@@ -424,7 +424,7 @@ const SubmitMessage = () => {
                 onClick={() => setShowQuotaModal(false)}
                 className="w-full py-6 font-normal text-white  transition-colors rounded-2xl bg-zinc-900 hover:bg-zinc-800"
               >
-                i understand
+                I Understand
               </Button>
             </motion.div>
           </div>
