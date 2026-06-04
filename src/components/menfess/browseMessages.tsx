@@ -29,7 +29,7 @@ const BrowseMessages = () => {
   }, []);
 
   const filteredMessages = messages.filter((msg) =>
-    msg.to.to().includes(search.to()),
+    msg.to.toLowerCase().includes(search.toLowerCase())
   );
 
   return (
@@ -139,7 +139,7 @@ const BrowseMessages = () => {
                       </div>
 
                       <p className="text-zinc-400 mb-10 line-clamp-3 leading-relaxed text-[15px] font-normal ">
-                        "{msg.message.to()}"
+                        "{msg.message}"
                       </p>
 
                       <div className="flex items-center gap-4 p-4 rounded-[1.5rem] bg-zinc-50/50 border border-zinc-100/50 group-hover:bg-white group-hover:border-zinc-200 transition-all duration-500">
@@ -180,7 +180,7 @@ const BrowseMessages = () => {
               <Search className="w-5 h-5 text-zinc-200" />
             </div>
             <p className="text-sm text-zinc-300 font-normal  tracking-tight">
-              no stories found for "{search.to()}"
+              no stories found for "{search}"
             </p>
           </motion.div>
         )}

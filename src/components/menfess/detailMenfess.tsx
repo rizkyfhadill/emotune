@@ -207,7 +207,7 @@ const DetailMenfess = () => {
           <div className="p-8 text-center border-b border-zinc-50">
             <h1 className="text-xl font-medium text-zinc-900 ">
               hello,{" "}
-              <span className="text-zinc-400">{data.to.to()}</span>
+              <span className="text-zinc-400">{data.to}</span>
             </h1>
           </div>
           <div className="px-8 py-8 bg-zinc-50/40">
@@ -231,7 +231,7 @@ const DetailMenfess = () => {
               size={32}
             />
             <p className="relative z-10 text-zinc-600 leading-relaxed  whitespace-pre-line">
-              {data.message.to()}
+              {data.message}
             </p>
             <Quote
               className="absolute bottom-6 right-6 text-zinc-50"

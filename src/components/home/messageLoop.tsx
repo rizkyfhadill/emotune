@@ -74,7 +74,7 @@ const MarqueeRow = ({
                     />
                     <div className="flex flex-col gap-0.5 overflow-hidden">
                       <p className="text-[11px] font-bold text-zinc-900 truncate  tracking-tight">
-                        {item.song.title()}
+                        {item.song.title}
                       </p>
                       <p className="text-[9px] text-zinc-300 font-medium  tracking-widest">
                         attached melody
