@@ -57,13 +57,13 @@ const MarqueeRow = ({
                 <div className="flex flex-col gap-5">
                   <div className="flex justify-between items-center">
                     <span className="text-[10px] font-bold tracking-widest text-zinc-400  bg-zinc-50 px-3 py-1 rounded-full border border-zinc-100/50">
-                      to: {item.to.to()}
+                      to: {item.to}
                     </span>
                     <div className="w-1.5 h-1.5 rounded-full bg-zinc-100 group-hover/card:bg-zinc-400 transition-colors" />
                   </div>
 
                   <p className="text-[14px] text-zinc-500 leading-relaxed line-clamp-2 font-normal  italic">
-                    "{item.message.to()}"
+                    "{item.message}"
                   </p>
 
                   <div className="flex items-center gap-4 mt-1 pt-5 border-t border-zinc-50">
@@ -74,7 +74,7 @@ const MarqueeRow = ({
                     />
                     <div className="flex flex-col gap-0.5 overflow-hidden">
                       <p className="text-[11px] font-bold text-zinc-900 truncate  tracking-tight">
-                        {item.song.title.to()}
+                        {item.song.title()}
                       </p>
                       <p className="text-[9px] text-zinc-300 font-medium  tracking-widest">
                         attached melody
