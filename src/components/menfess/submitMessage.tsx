@@ -153,7 +153,7 @@ const SubmitMessage = () => {
         const result = await res.json();
         setNotification({
           type: "error",
-          message: result.error || "failed to send",
+          message: result.error || "Failed to send",
         });
       }
     } catch (err) {
@@ -193,12 +193,12 @@ const SubmitMessage = () => {
               {/* Receiver Field */}
               <div className="space-y-2">
                 <label className="text-[11px] font-medium text-zinc-400  flex items-center gap-2 px-1">
-                  <User size={14} /> to:
+                  <User size={14} /> To:
                 </label>
                 <Input
                   required
                   className="py-6  bg-white shadow-none rounded-2xl border-zinc-100 focus:ring-0"
-                  placeholder="enter name..."
+                  placeholder="Enter name..."
                   value={formData.to}
                   onChange={(e) =>
                     setFormData({ ...formData, to: e.target.value })
@@ -209,12 +209,12 @@ const SubmitMessage = () => {
               {/* Message Field */}
               <div className="space-y-2">
                 <label className="text-[11px] font-medium text-zinc-400  flex items-center gap-2 px-1">
-                  <MessageCircle size={14} /> message:
+                  <MessageCircle size={14} /> Message:
                 </label>
                 <Textarea
                   required
                   className="rounded-2xl border-zinc-100 bg-white min-h-[120px] focus:ring-0  resize-none shadow-none"
-                  placeholder="write your secret..."
+                  placeholder="Write your secret..."
                   value={formData.message}
                   onChange={(e) =>
                     setFormData({ ...formData, message: e.target.value })
@@ -225,7 +225,7 @@ const SubmitMessage = () => {
               {/* Song Selector Field */}
               <div className="relative space-y-2" ref={dropdownRef}>
                 <label className="text-[11px] font-medium text-zinc-400  flex items-center gap-2 px-1">
-                  <Music size={14} /> song:
+                  <Music size={14} /> Song:
                 </label>
 
                 {formData.songTitle ? (
@@ -259,7 +259,7 @@ const SubmitMessage = () => {
                       onChange={(e) => handleSearchChange(e.target.value)}
                       value={searchQuery}
                       className="py-6 pl-12 pr-10  bg-white shadow-none rounded-2xl border-zinc-100 focus:ring-0"
-                      placeholder="search for any song globally..."
+                      placeholder="Search for any song globally..."
                     />
                     {showDropdown && (
                       <button
@@ -358,7 +358,7 @@ const SubmitMessage = () => {
                     <span>delivering...</span>
                   </div>
                 ) : (
-                  "send story"
+                  "Send story"
                 )}
               </Button>
             </form>
